@@ -22,21 +22,9 @@
     --body-tex:radial-gradient(55% 40% at 90% -5%,rgba(138,47,29,.06),transparent 60%),radial-gradient(45% 40% at 0% 20%,rgba(61,107,80,.05),transparent 60%);
     --max:1060px;
   }
-  :root[data-theme="dark"]{
-    --bg:#161210;--bg2:#1d1815;--panel:#1f1a16;--panel2:#241e19;
-    --line:#372e26;--line2:#453a2f;
-    --ink:#efe7db;--ink-soft:#b3a794;--ink-dim:#7d715e;
-    --accent:#e07a5f;--accent-2:#e8927a;--accent-soft:#3a241d;
-    --sage:#8fbf9f;--sage-soft:#22312a;--gold:#d9b25e;--gold-soft:#332a18;
-    --nav-bg:rgba(22,18,16,.82);
-    --shadow:0 16px 44px -22px rgba(0,0,0,.6);
-    --shadow-sm:0 6px 18px -12px rgba(0,0,0,.5);
-    --body-tex:radial-gradient(55% 40% at 90% -5%,rgba(224,122,95,.07),transparent 60%),radial-gradient(45% 40% at 0% 20%,rgba(143,191,159,.05),transparent 60%);
-  }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.68;-webkit-font-smoothing:antialiased;background-image:var(--body-tex)}
-  body,nav,.card,.pub,.job,.proj,.hn,.chip,.tag,.theme-btn,.contact-card,.iv,footer{transition:background-color .3s ease,border-color .3s ease,color .3s ease}
   h1,h2,h3,h4{font-family:'Source Serif 4',serif;font-weight:600;line-height:1.18;letter-spacing:-.01em}
   a{color:var(--accent);text-decoration:none}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
